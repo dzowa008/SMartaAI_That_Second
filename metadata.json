@@ -1,0 +1,7 @@
+{
+  "name": "SmaRta AI Note Taker",
+  "description": "An intelligent note-taking application powered by the Gemini API. It features voice-to-text transcription, an AI writing assistant, file uploads, and an AI-powered quiz generator to supercharge your productivity and learning.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
